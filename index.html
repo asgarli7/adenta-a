@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071a36">
+<title>AdentA — Stomatologiya</title>
+<style>
+:root{--navy:#071a36;--navy2:#0c2b55;--blue:#55b8ff;--ice:#eaf4ff;--ink:#102746;--muted:#64758b;--white:#fff;--gold:#e9b85b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;background:#f4f8fd;color:var(--ink)}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+header{position:absolute;z-index:5;top:0;left:0;right:0;color:#fff;padding:22px clamp(18px,5vw,76px);display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-size:27px;font-weight:800;letter-spacing:-1px}.tooth{font-size:34px;color:#77c8ff}
+nav{display:flex;align-items:center;gap:26px;font-size:14px;color:#e8f2ff}nav a:hover{color:#72c9ff}
+.header-actions{display:flex;align-items:center;gap:12px}.lang{background:#18375e;color:#fff;border:1px solid #52749a;border-radius:20px;padding:9px 12px}
+.login{border:1px solid #7392b4;background:#ffffff12;color:white;border-radius:24px;padding:10px 16px}
+.hero{min-height:660px;background:radial-gradient(ellipse at 75% 40%,#376b9d 0,#163c69 35%,#071a36 72%);color:white;position:relative;overflow:hidden;padding:145px clamp(20px,5vw,76px) 70px}
+.hero:before{content:"";position:absolute;width:600px;height:600px;border:1px solid #8acbff35;border-radius:50%;right:15%;top:-160px;box-shadow:0 0 0 65px #8acbff0a,0 0 0 130px #8acbff08}
+.hero-inner{position:relative;z-index:1;max-width:1280px;margin:auto;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px}
+.eyebrow{letter-spacing:4px;text-transform:uppercase;color:#a9dfff;font-size:12px;font-weight:700}
+h1{font-size:clamp(42px,5.2vw,70px);line-height:1.04;letter-spacing:-2.5px;margin:18px 0}.accent{color:#65c3ff}
+.lead{font-size:18px;line-height:1.65;color:#d4e5f6;max-width:520px}
+.actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:28px}
+.primary{border:0;background:linear-gradient(110deg,#70caff,#2999ef);color:#062044;padding:16px 22px;border-radius:30px;font-weight:800;box-shadow:0 10px 30px #168ee955}
+.secondary{border:1px solid #8cb2d4;color:white;padding:15px 21px;border-radius:30px;background:#ffffff0c}
+.doctor-wrap{height:470px;position:relative;display:flex;justify-content:center;align-items:end}
+.doctor-wrap:before{content:"";position:absolute;width:360px;height:360px;border-radius:50%;background:linear-gradient(140deg,#8bcfff66,#ffffff08);filter:blur(2px);bottom:25px}
+.doctor{position:relative;z-index:1;height:100%;max-width:100%;object-fit:contain;object-position:bottom;border-radius:0 0 30px 30px;mix-blend-mode:normal;mask-image:linear-gradient(to bottom,black 88%,transparent)}
+.doctor-tag{position:absolute;z-index:2;right:0;bottom:42px;background:#0a2447d9;border:1px solid #8bbbe255;border-radius:18px;padding:15px 20px;backdrop-filter:blur(12px)}
+.doctor-tag strong{display:block;font-size:20px}.doctor-tag span{font-size:13px;color:#b8d9f4}
+main{max-width:1280px;margin:auto;padding:0 clamp(16px,4vw,54px)}
+.services{position:relative;margin-top:-38px;z-index:2;background:#fff;border:1px solid #dce9f7;border-radius:28px;padding:26px;box-shadow:0 18px 55px #173b641c;display:grid;grid-template-columns:1.2fr repeat(5,1fr);gap:12px;align-items:center}
+.service-intro small{letter-spacing:3px;color:#4c9bce;font-weight:800}.service-intro h2{font-size:23px;margin:8px 0}.service{background:#f1f7ff;border:1px solid #e2edfa;border-radius:20px;text-align:center;padding:18px 8px;min-height:112px;display:flex;flex-direction:column;justify-content:center;gap:10px;font-weight:700;font-size:13px}
+.service b{font-size:30px;color:#4ea9e9}
+.section{padding:86px 0}.section-title{font-size:34px;letter-spacing:-1px;margin:0 0 12px}.sub{color:var(--muted);line-height:1.7}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.about-photo{height:390px;border-radius:28px;overflow:hidden;background:#dceafa}.about-photo img{width:100%;height:100%;object-fit:cover;object-position:top}
+.about-points{display:grid;gap:15px;margin:25px 0}.point{display:flex;gap:12px;align-items:center;color:#284665}.point i{font-style:normal;background:#e2f2ff;color:#1678b8;width:34px;height:34px;border-radius:50%;display:grid;place-items:center}
+.reviews{background:linear-gradient(135deg,#eaf4ff,#fff);border:1px solid #dbe9f7;border-radius:30px;padding:30px}
+.review-top{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.rating{font-size:48px;font-weight:850;color:var(--navy)}.stars{color:#e7aa35;letter-spacing:3px}
+.review-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px;margin-top:24px}.review-form{background:#fff;border-radius:22px;padding:22px;border:1px solid #e1ebf6}
+input,textarea{width:100%;padding:13px 14px;border:1px solid #d7e3ef;border-radius:12px;margin:7px 0 14px;font:inherit}textarea{min-height:110px;resize:vertical}
+.star-picker{display:flex;gap:8px;margin:8px 0 14px}.star-picker button{border:0;background:none;font-size:27px;color:#cbd5e1;padding:0}.star-picker button.active{color:#e7aa35}
+.review-list{display:grid;gap:12px}.review-item{background:#fff;border:1px solid #e3edf7;border-radius:16px;padding:17px}.review-item p{margin:8px 0 0;color:#52657a;line-height:1.55}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.contact-card{background:var(--navy);color:white;border-radius:26px;padding:28px}.contact-row{display:flex;gap:13px;align-items:center;padding:13px 0;border-bottom:1px solid #ffffff20}.contact-row:last-child{border:0}
+footer{background:#06162e;color:#c7d9ec;padding:36px clamp(18px,5vw,76px);margin-top:30px}.footer-inner{max-width:1280px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.whatsapp{position:fixed;right:22px;bottom:22px;z-index:10;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:#20c66b;color:#fff;font-size:28px;box-shadow:0 8px 24px #0b673a55}
+.hidden{display:none!important}
+@media(max-width:900px){nav{display:none}.hero-inner{grid-template-columns:1fr}.hero{padding-top:125px}.doctor-wrap{height:380px}.services{grid-template-columns:repeat(3,1fr)}.service-intro{grid-column:1/-1}.about,.contact{grid-template-columns:1fr}.review-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.brand{font-size:22px}.hero{min-height:auto;padding-bottom:65px}h1{font-size:43px}.doctor-wrap{height:330px}.services{grid-template-columns:repeat(2,1fr);padding:16px}.service-intro{grid-column:1/-1}.section{padding:55px 0}.section-title{font-size:29px}.about-photo{height:310px}.reviews{padding:18px}.rating{font-size:40px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#"><span class="tooth">♧</span> AdentA</a>
+  <nav><a href="#home" data-i="home">Ana səhifə</a><a href="#services" data-i="services">Xidmətlər</a><a href="#about" data-i="about">Həkim haqqında</a><a href="#reviews" data-i="reviews">Pasiyent rəyləri</a><a href="#contact" data-i="contact">Əlaqə</a></nav>
+  <div class="header-actions">
+    <select class="lang" id="language" aria-label="Language"><option value="az">AZ</option><option value="en">EN</option><option value="ru">РУС</option></select>
+    <button class="login" type="button" id="loginBtn">Giriş / Qeydiyyat</button>
+  </div>
+</header>
+<section class="hero" id="home">
+ <div class="hero-inner">
+  <div>
+   <div class="eyebrow" data-i="eyebrow">Stomatologiya</div>
+   <h1 data-i="headline">Sağlam gülüşünüz<br>bizim <span class="accent">prioritetimizdir.</span></h1>
+   <p class="lead" data-i="lead">Peşəkar yanaşma, müasir texnologiya və qayğıkeş xidmət.</p>
+   <div class="actions"><a class="primary" href="https://wa.me/994503512595?text=Salam%2C%20AdentA%20%C3%BC%C3%A7%C3%BCn%20q%C9%99bul%20bar%C9%99d%C9%99%20m%C9%99lumat%20almaq%20ist%C9%99yir%C9%99m" data-i="appointment">Qəbul üçün müraciət et →</a><a class="secondary" href="#about" data-i="doctorLink">Həkimlə tanış olun</a></div>
+  </div>
+  <div class="doctor-wrap"><img class="doctor" src="assets/doctor.jpg" alt="Stomatoloq Azər Əsgərov"><div class="doctor-tag"><strong>Azər Əsgərov</strong><span data-i="dentist">Stomatoloq</span></div></div>
+ </div>
+</section>
+<main>
+ <section class="services" id="services">
+  <div class="service-intro"><small data-i="ourServices">XİDMƏTLƏRİMİZ</small><h2 data-i="servicesTitle">Geniş spektrli stomatoloji xidmətlər</h2></div>
+  <div class="service"><b>✦</b><span data-i="s1">Diş müalicəsi</span></div>
+  <div class="service"><b>✧</b><span data-i="s2">Peşəkar təmizlik</span></div>
+  <div class="service"><b>◈</b><span data-i="s3">İmplantasiya</span></div>
+  <div class="service"><b>⌁</b><span data-i="s4">Ortodontik müalicə</span></div>
+  <div class="service"><b>◇</b><span data-i="s5">Diş estetikası</span></div>
+ </section>
+ <section class="section about" id="about">
+  <div class="about-photo"><img src="assets/doctor.jpg" alt="Azər Əsgərov"></div>
+  <div><div class="eyebrow" style="color:#398fc7" data-i="aboutEyebrow">HƏKİM HAQQINDA</div><h2 class="section-title">Azər Əsgərov</h2><p class="sub" data-i="aboutText">Stomatoloq. 5 ildən artıq peşəkar fəaliyyət təcrübəsi. Stomatoloji konfranslarda iştirak və davamlı peşəkar inkişaf.</p>
+   <div class="about-points"><div class="point"><i>✓</i><span data-i="exp">5 ildən artıq təcrübə</span></div><div class="point"><i>✦</i><span data-i="conf">Stomatoloji konfranslarda iştirak</span></div><div class="point"><i>＋</i><span data-i="care">Pasiyent yönümlü yanaşma</span></div></div>
+   <a class="primary" href="https://wa.me/994503512595" data-i="contactDoctor">Əlaqə saxla →</a>
+  </div>
+ </section>
+ <section class="section" id="reviews">
+  <div class="reviews">
+   <div class="review-top"><div><div class="eyebrow" style="color:#398fc7" data-i="reviewEyebrow">PASİYENT TƏCRÜBƏSİ</div><h2 class="section-title" data-i="reviewTitle">Pasiyent rəyləri</h2><p class="sub" data-i="reviewSub">Təcrübənizi bölüşün və digər pasiyentlərə kömək edin.</p></div><div><div class="rating" id="average">— <span class="stars">★★★★★</span></div><div class="sub" id="reviewCount">Hələ rəy yoxdur</div></div></div>
+   <div class="review-grid">
+    <form class="review-form" id="reviewForm"><h3 data-i="writeReview">Rəy yazın</h3><label data-i="yourName">Adınız</label><input id="reviewName" maxlength="60" required placeholder="Adınız"><label data-i="yourRating">Qiymətləndirməniz</label><div class="star-picker" id="starPicker" aria-label="Choose rating"></div><label data-i="yourReview">Rəyiniz</label><textarea id="reviewText" maxlength="1000" required placeholder="Təcrübənizi yazın..."></textarea><button class="primary" type="submit" data-i="sendReview">Rəyi göndər</button><p class="sub" style="font-size:12px" data-i="reviewNote">İlkin görünüş: rəylərin onlayn paylaşılması üçün server bağlantısı qurulmalıdır.</p></form>
+    <div><h3 data-i="recentReviews">Son rəylər</h3><div class="review-list" id="reviewList"><div class="review-item sub" data-i="noReviews">Hələ rəy yoxdur. İlk rəyi siz yazın.</div></div></div>
+   </div>
+  </div>
+ </section>
+ <section class="section contact" id="contact">
+  <div><div class="eyebrow" style="color:#398fc7" data-i="contactEyebrow">BİZİMLƏ ƏLAQƏ</div><h2 class="section-title" data-i="contactTitle">Sizi AdentA-da gözləyirik</h2><p class="sub" data-i="contactText">Qəbul və məlumat üçün bizimlə əlaqə saxlayın.</p><a class="primary" href="https://wa.me/994503512595" data-i="whatsapp">WhatsApp ilə yazın →</a></div>
+  <div class="contact-card"><h2>AdentA</h2><div class="contact-row">☎ <a href="tel:+994503512595">+994 50 351 25 95</a></div><div class="contact-row">⌖ Bakı, Yasamal rayonu, Şərifzadə 203</div><div class="contact-row">◷ <span data-i="hours">Hər gün saat 10:00-dan. Bağlanış saatı dəqiqləşdirilməlidir.</span></div><div class="contact-row">◎ <a href="https://www.instagram.com/stomatoloq.adenta/" target="_blank" rel="noopener">@stomatoloq.adenta</a></div><div class="contact-row"><a href="assets/instagram-qr.png" target="_blank" data-i="instagramQr">Instagram QR koduna bax</a></div></div>
+ </section>
+</main>
+<footer><div class="footer-inner"><div><div class="brand"><span class="tooth">♧</span> AdentA</div><small>Healthy Smile. Better Life.</small></div><div>© <span id="year"></span> AdentA · Bakı, Azərbaycan</div><div><a href="https://www.instagram.com/stomatoloq.adenta/" target="_blank">Instagram</a>　·　<a href="https://wa.me/994503512595">WhatsApp</a></div></div></footer>
+<a class="whatsapp" href="https://wa.me/994503512595" aria-label="WhatsApp">◉</a>
+<script>
+const translations={
+az:{home:"Ana səhifə",services:"Xidmətlər",about:"Həkim haqqında",reviews:"Pasiyent rəyləri",contact:"Əlaqə",eyebrow:"Stomatologiya",headline:'Sağlam gülüşünüz<br>bizim <span class="accent">prioritetimizdir.</span>',lead:"Peşəkar yanaşma, müasir texnologiya və qayğıkeş xidmət.",appointment:"Qəbul üçün müraciət et →",doctorLink:"Həkimlə tanış olun",dentist:"Stomatoloq",ourServices:"XİDMƏTLƏRİMİZ",servicesTitle:"Geniş spektrli stomatoloji xidmətlər",s1:"Diş müalicəsi",s2:"Peşəkar təmizlik",s3:"İmplantasiya",s4:"Ortodontik müalicə",s5:"Diş estetikası",aboutEyebrow:"HƏKİM HAQQINDA",aboutText:"Stomatoloq. 5 ildən artıq peşəkar fəaliyyət təcrübəsi. Stomatoloji konfranslarda iştirak və davamlı peşəkar inkişaf.",exp:"5 ildən artıq təcrübə",conf:"Stomatoloji konfranslarda iştirak",care:"Pasiyent yönümlü yanaşma",contactDoctor:"Əlaqə saxla →",reviewEyebrow:"PASİYENT TƏCRÜBƏSİ",reviewTitle:"Pasiyent rəyləri",reviewSub:"Təcrübənizi bölüşün və digər pasiyentlərə kömək edin.",writeReview:"Rəy yazın",yourName:"Adınız",yourRating:"Qiymətləndirməniz",yourReview:"Rəyiniz",sendReview:"Rəyi göndər",reviewNote:"İlkin görünüş: rəylərin onlayn paylaşılması üçün server bağlantısı qurulmalıdır.",recentReviews:"Son rəylər",noReviews:"Hələ rəy yoxdur. İlk rəyi siz yazın.",contactEyebrow:"BİZİMLƏ ƏLAQƏ",contactTitle:"Sizi AdentA-da gözləyirik",contactText:"Qəbul və məlumat üçün bizimlə əlaqə saxlayın.",whatsapp:"WhatsApp ilə yazın →",hours:"Hər gün saat 10:00-dan. Bağlanış saatı dəqiqləşdirilməlidir.",instagramQr:"Instagram QR koduna bax"},
+en:{home:"Home",services:"Services",about:"About the doctor",reviews:"Patient reviews",contact:"Contact",eyebrow:"Dentistry",headline:'Your healthy smile<br>is our <span class="accent">priority.</span>',lead:"Professional care, modern technology and a thoughtful approach.",appointment:"Request an appointment →",doctorLink:"Meet the doctor",dentist:"Dentist",ourServices:"OUR SERVICES",servicesTitle:"A wide range of dental services",s1:"Dental treatment",s2:"Professional cleaning",s3:"Implantation",s4:"Orthodontic treatment",s5:"Dental aesthetics",aboutEyebrow:"ABOUT THE DOCTOR",aboutText:"Dentist with more than 5 years of professional experience. Participates in dental conferences and ongoing professional development.",exp:"More than 5 years of experience",conf:"Participation in dental conferences",care:"Patient-focused approach",contactDoctor:"Contact →",reviewEyebrow:"PATIENT EXPERIENCE",reviewTitle:"Patient reviews",reviewSub:"Share your experience and help other patients.",writeReview:"Write a review",yourName:"Your name",yourRating:"Your rating",yourReview:"Your review",sendReview:"Submit review",reviewNote:"Prototype: server connection is needed to publish reviews online.",recentReviews:"Recent reviews",noReviews:"No reviews yet. Be the first to write one.",contactEyebrow:"CONTACT US",contactTitle:"We welcome you to AdentA",contactText:"Contact us for appointments and information.",whatsapp:"Message on WhatsApp →",hours:"From 10:00 daily. Closing time needs confirmation.",instagramQr:"View Instagram QR code"},
+ru:{home:"Главная",services:"Услуги",about:"О враче",reviews:"Отзывы пациентов",contact:"Контакты",eyebrow:"Стоматология",headline:'Здоровая улыбка<br>— наш <span class="accent">приоритет.</span>',lead:"Профессиональный подход, современные технологии и забота.",appointment:"Записаться на приём →",doctorLink:"Познакомиться с врачом",dentist:"Стоматолог",ourServices:"НАШИ УСЛУГИ",servicesTitle:"Широкий спектр стоматологических услуг",s1:"Лечение зубов",s2:"Профессиональная чистка",s3:"Имплантация",s4:"Ортодонтическое лечение",s5:"Эстетика зубов",aboutEyebrow:"О ВРАЧЕ",aboutText:"Стоматолог. Более 5 лет профессионального опыта. Участие в стоматологических конференциях и постоянное профессиональное развитие.",exp:"Более 5 лет опыта",conf:"Участие в стоматологических конференциях",care:"Внимание к пациентам",contactDoctor:"Связаться →",reviewEyebrow:"ОПЫТ ПАЦИЕНТОВ",reviewTitle:"Отзывы пациентов",reviewSub:"Поделитесь опытом и помогите другим пациентам.",writeReview:"Оставить отзыв",yourName:"Ваше имя",yourRating:"Ваша оценка",yourReview:"Ваш отзыв",sendReview:"Отправить отзыв",reviewNote:"Демо-версия: для публикации отзывов нужен сервер.",recentReviews:"Последние отзывы",noReviews:"Отзывов пока нет. Оставьте первый отзыв.",contactEyebrow:"СВЯЖИТЕСЬ С НАМИ",contactTitle:"Ждём вас в AdentA",contactText:"Свяжитесь с нами для записи и получения информации.",whatsapp:"Написать в WhatsApp →",hours:"Ежедневно с 10:00. Время закрытия уточняется.",instagramQr:"Открыть QR-код Instagram"}
+};
+function setLang(lang){document.documentElement.lang=lang;document.querySelectorAll("[data-i]").forEach(el=>{const v=translations[lang][el.dataset.i];if(v!==undefined)el.innerHTML=v});}
+document.getElementById("language").addEventListener("change",e=>setLang(e.target.value));
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("loginBtn").addEventListener("click",()=>alert("Google və e-poçt qeydiyyatı növbəti mərhələdə serverə qoşulacaq."));
+let chosen=5;const picker=document.getElementById("starPicker");
+for(let n=1;n<=5;n++){const b=document.createElement("button");b.type="button";b.textContent="★";b.setAttribute("aria-label",n+" stars");b.addEventListener("click",()=>{chosen=n;paintStars()});picker.appendChild(b)}
+function paintStars(){[...picker.children].forEach((b,i)=>b.classList.toggle("active",i<chosen))}paintStars();
+const reviews=[];
+function renderReviews(){const list=document.getElementById("reviewList");list.innerHTML="";if(!reviews.length){list.textContent=translations[document.getElementById("language").value].noReviews;list.className="review-list sub";document.getElementById("average").innerHTML='— <span class="stars">★★★★★</span>';document.getElementById("reviewCount").textContent="0";return}list.className="review-list";reviews.slice().reverse().forEach(r=>{const d=document.createElement("div");d.className="review-item";const st=document.createElement("div");st.className="stars";st.textContent="★".repeat(r.rating)+"☆".repeat(5-r.rating);const name=document.createElement("strong");name.textContent=r.name;const p=document.createElement("p");p.textContent=r.text;d.append(st,name,p);list.append(d)});const avg=reviews.reduce((a,r)=>a+r.rating,0)/reviews.length;document.getElementById("average").innerHTML=avg.toFixed(1)+' <span class="stars">★★★★★</span>';document.getElementById("reviewCount").textContent=reviews.length+" rəy"}
+document.getElementById("reviewForm").addEventListener("submit",e=>{e.preventDefault();const name=document.getElementById("reviewName").value.trim(),text=document.getElementById("reviewText").value.trim();if(!name||!text)return;reviews.push({name,text,rating:chosen});renderReviews();e.target.reset();chosen=5;paintStars();alert("Rəy bu ilkin nümayişdə yalnız bu brauzerdə görünür. Hamıya açıq dərc üçün verilənlər bazası qoşulacaq.")});
+renderReviews();
+</script>
+</body></html>
